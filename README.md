@@ -1,111 +1,55 @@
 <h1 align="center">Hi, I'm Moquaddas</h1>
-<h3 align="center">Frontend Developer | React & Tailwind Enthusiast | Building clean and responsive web experiences</h3>
+<h3 align="center">Data Science | Machine Learning Enthusiast | Full-Stack Developer | Building intelligent and scalable web solutions</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/moquaddas-waris/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+    <img src="https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin&logoColor=white" />
   </a>
-  <a href="moquaddas-waris.netlify.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-black?style=for-the-badge&logo=vercel" />
+  &nbsp;&nbsp;
+  <a href="https://moquaddas-waris.netlify.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-black?style=flat&logo=vercel&logoColor=white" />
   </a>
+  &nbsp;&nbsp;
   <a href="mailto:24cd3026@rgipt.ac.in">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
+    <img src="https://img.shields.io/badge/Email-red?style=flat&logo=gmail&logoColor=white" />
   </a>
 </p>
 
----
 
-## 🚀 About Me
-- 🌱 Currently learning **React, Tailwind CSS, JavaScript, and frontend best practices**
-- 💻 Passionate about **building modern, responsive, and user-friendly web interfaces**
-- 🎯 Interested in **Frontend Development, UI/UX, and Web Projects**
-- 🛠️ Working on **personal projects, portfolio improvements, and React apps**
-- 📫 Reach me at: **YOUR_EMAIL**
 
 ---
 
-## 🛠️ Tech Stack
+# About Me:
+
+* Currently exploring **Data Science, Machine Learning, Full-Stack Development, and Open Source**
+* Building **smart, scalable, and user-focused applications**
+* Interested in **AI, ML, data-driven solutions, and software development**
+* Always learning, building, and contributing to meaningful projects
+
+
+---
+
+# Tech Stack
 
 ### **Languages**
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,python" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,html,css,js,python" />
 </p>
 
-### **Frontend**
+### **Developement**
 <p>
-  <img src="https://skillicons.dev/icons?i=react,tailwind,vite" />
+  <img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap,mongodb,mysql,express,nodejs,vite" />
 </p>
+
+### **Data Science & Machine Learning**
+<p>
+  <img src="https://skillicons.dev/icons?i=python,anaconda,sklearn,tensorflow,pytorch,opencv" />
+</p>
+<p> <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" /> <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" /> <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" /> <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" /> </p>
 
 ### **Tools & Platforms**
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,arduino,unity" />
 </p>
 
 ---
-
-## 📌 Featured Projects
-
-### 🌐 Portfolio Website
-A modern and responsive personal portfolio website built to showcase my skills, projects, and contact information with a clean UI and smooth user experience.
-
-**Tech Stack:** React, Tailwind CSS, Vite
-
-🔗 **Live Demo:** YOUR_PORTFOLIO_LINK  
-🔗 **Repository:** YOUR_PORTFOLIO_REPO_LINK
-
----
-
-### 🎬 Movie Recommender System
-A machine learning-based movie recommendation system that suggests similar movies using **vectorization** and **cosine similarity**.
-
-**Tech Stack:** Python, Pandas, Scikit-learn
-
-🔗 **Repository:** YOUR_MOVIE_REPO_LINK
-
----
-
-### 🚄 High Speed LFR
-A project focused on building a fast and efficient web experience with modern frontend technologies and a clean responsive design.
-
-**Tech Stack:** React, Tailwind CSS, JavaScript
-
-🔗 **Repository:** YOUR_LFR_REPO_LINK
-
----
-
-### 🎮 Number Guess Game
-A simple Python game where the user tries to guess the correct number with hints and feedback.
-
-**Tech Stack:** Python
-
-🔗 **Repository:** YOUR_GAME_REPO_LINK
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight" alt="GitHub Stats" height="170"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight" alt="GitHub Streak" height="170"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
-
----
-
-## 🌍 Connect With Me
-<p align="left">
-  <a href="YOUR_LINKEDIN_LINK" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" />
-  </a>
-  <a href="YOUR_GITHUB_PROFILE_LINK" target="_blank">
-    <img src="https://skillicons.dev/icons?i=github" />
-  </a>
-</p>
-
----
-
-## ✨ Fun Fact
-I enjoy building projects that are not just functional, but also **clean, interactive, and visually appealing**.
