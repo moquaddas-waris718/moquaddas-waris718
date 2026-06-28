@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Moquaddas</h1>
-<h3 align="center">Data Science | Machine Learning Enthusiast | Full-Stack Developer | Building intelligent and scalable web solutions</h3>
+<h3 align="center">Data Science | Machine Learning Enthusiast | Full-Stack Developer</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/moquaddas-waris/" target="_blank">
