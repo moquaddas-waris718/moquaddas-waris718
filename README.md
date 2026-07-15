@@ -2,11 +2,11 @@
 <h3 align="center">Data Science | Machine Learning Enthusiast | Full-Stack Developer</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/moquaddas-waris/" target="_blank">
+  <a href="https://www.linkedin.com/in/moquaddaswaris/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin&logoColor=white" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://moquaddas-waris.netlify.app/" target="_blank">
+  <a href="https://moquaddaswaris.netlify.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-black?style=flat&logo=vercel&logoColor=white" />
   </a>
   &nbsp;&nbsp;
