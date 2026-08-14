@@ -9,7 +9,7 @@
 <a href="https://www.linkedin.com/in/moquaddaswaris/" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-<a href="https://moquaddaswaris.netlify.app/" target="_blank">
+<a href="https://moquaddaswaris.me/" target="_blank">
   <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 <a href="mailto:24cd3026@rgipt.ac.in">
@@ -57,20 +57,6 @@ currently_learning: Deep Learning, System Design, Cloud
 
 <br/>
 
-## GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=moquaddaswaris&show_icons=true&theme=radical&hide_border=true&count_private=true" width="48%" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=moquaddaswaris&theme=radical&hide_border=true" width="48%" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=moquaddaswaris&layout=compact&theme=radical&hide_border=true" width="48%" />
-
-</div>
-
-
-<br/>
-
 <br/>
 
 ## Connect With Me
@@ -80,7 +66,7 @@ currently_learning: Deep Learning, System Design, Cloud
 <a href="https://www.linkedin.com/in/moquaddaswaris/" target="_blank">
   <img src="https://img.shields.io/badge/-Connect-blue?style=social&logo=linkedin" />
 </a>
-<a href="https://moquaddaswaris.netlify.app/" target="_blank">
+<a href="https://moquaddaswaris.me/" target="_blank">
   <img src="https://img.shields.io/badge/-View%20Portfolio-black?style=social&logo=vercel" />
 </a>
 <a href="mailto:24cd3026@rgipt.ac.in">
